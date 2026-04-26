@@ -45,7 +45,12 @@ export default function Viewer({ board }: ViewerParams): JSX.Element {
   }
 
   const setNextMove = () => {
-    setMoveIndex(prevMoveIndex => Math.min(prevMoveIndex + 1, moves.length - 1))
+    setMoveIndex(prevMoveIndex =>
+      Math.min(
+        prevMoveIndex + 1,
+        moves.length - 1
+      )
+    )
   }
 
   const setLastMove = () => {

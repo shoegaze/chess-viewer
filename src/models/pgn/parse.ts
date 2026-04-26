@@ -56,7 +56,9 @@ export default function parsePng(pgnText: string): ParsePngResult {
         }
       }
 
-      const parseResult = parseMetadataEntry(metadataEntry.scannedText)
+      const parseResult = parseMetadataEntry(
+        metadataEntry.scannedText
+      )
 
       if (parseResult === null) {
         return {

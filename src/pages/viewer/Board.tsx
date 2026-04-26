@@ -1,4 +1,5 @@
 import type { JSX } from 'react'
+
 import type { PngMove } from '../../models/pgn/parse.ts'
 
 import type {

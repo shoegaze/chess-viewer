@@ -10,7 +10,9 @@ interface TimelineParams {
 
 export default function Timeline({ metadata }: TimelineParams): JSX.Element {
   const metadataKeys = Object.keys(metadata)
-  const metadataEntries = metadataKeys.map(key => [key, metadata[key]])
+  const metadataEntries = metadataKeys.map(key =>
+    [key, metadata[key]]
+  )
 
   return (
     <div className="w-full h-auto bg-red">
